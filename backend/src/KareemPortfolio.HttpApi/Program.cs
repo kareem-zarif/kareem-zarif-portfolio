@@ -33,6 +33,9 @@ builder.Services.AddAuthorization(options =>
     options.AddPolicy(
         PortfolioPermissions.AppShell.Manage,
         policy => policy.RequireClaim("permission", PortfolioPermissions.AppShell.Manage));
+    options.AddPolicy(
+        PortfolioPermissions.HomePage.Manage,
+        policy => policy.RequireClaim("permission", PortfolioPermissions.HomePage.Manage));
 });
 
 builder.Services.AddControllers();
