@@ -42,7 +42,7 @@ public sealed class AppShellAppService : IAppShellAppService
         string? theme,
         CancellationToken cancellationToken = default)
     {
-        var configuration = await _repository.GetAsync(cancellationToken);
+        var configuration = await _repository.GetAsync(cancelltionToken);
 
         configuration.Update(
             ToDomain(input.BrandName),
