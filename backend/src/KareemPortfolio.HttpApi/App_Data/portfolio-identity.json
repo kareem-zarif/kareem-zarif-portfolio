@@ -1,0 +1,71 @@
+{
+  "fullName": {
+    "en": "Kareem Zarif",
+    "ar": "كريم ظريف"
+  },
+  "professionalTitle": {
+    "en": "Business-Oriented .NET Full Stack Developer",
+    "ar": "مطوّر .NET Full Stack يركز على أنظمة الأعمال"
+  },
+  "mainMessage": {
+    "en": "I build business systems, not just screens.",
+    "ar": "أبني أنظمة أعمال، وليس مجرد شاشات."
+  },
+  "summary": {
+    "en": "I design and build ERP, CRM, and workflow-driven web applications with ASP.NET Core, Angular, SQL Server, and clean architecture.",
+    "ar": "أصمم وأبني تطبيقات ويب قائمة على سير العمل مثل ERP وCRM باستخدام ASP.NET Core وAngular وSQL Server وبنية نظيفة."
+  },
+  "audienceFocus": [
+    ".NET full-stack development",
+    "ERP and CRM workflows",
+    "Enterprise application architecture",
+    "Admin dashboards and business CRUD",
+    "SQL Server and cloud-ready APIs"
+  ],
+  "callToActions": [
+    {
+      "key": "view-projects",
+      "label": {
+        "en": "View Projects",
+        "ar": "عرض المشاريع"
+      },
+      "url": "/projects",
+      "displayOrder": 10,
+      "isPrimary": true,
+      "openInNewTab": false
+    },
+    {
+      "key": "download-cv",
+      "label": {
+        "en": "Download CV",
+        "ar": "تحميل السيرة الذاتية"
+      },
+      "url": "/assets/kareem-zarif-cv.pdf",
+      "displayOrder": 20,
+      "isPrimary": false,
+      "openInNewTab": true
+    },
+    {
+      "key": "contact-me",
+      "label": {
+        "en": "Contact Me",
+        "ar": "تواصل معي"
+      },
+      "url": "/contact",
+      "displayOrder": 30,
+      "isPrimary": false,
+      "openInNewTab": false
+    },
+    {
+      "key": "github",
+      "label": {
+        "en": "GitHub",
+        "ar": "GitHub"
+      },
+      "url": "https://github.com/kareem-zarif",
+      "displayOrder": 40,
+      "isPrimary": false,
+      "openInNewTab": true
+    }
+  ]
+}

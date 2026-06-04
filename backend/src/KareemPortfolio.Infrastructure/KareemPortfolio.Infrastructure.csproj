@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KareemPortfolio.Application\KareemPortfolio.Application.csproj" />
+    <ProjectReference Include="..\KareemPortfolio.Application.Contracts\KareemPortfolio.Application.Contracts.csproj" />
+    <ProjectReference Include="..\KareemPortfolio.Domain\KareemPortfolio.Domain.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+backend/src/KareemPortfolio.HttpApi/App_Data/*.runtime.json
