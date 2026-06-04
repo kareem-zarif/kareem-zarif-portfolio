@@ -6,3 +6,4 @@ obj/
 *.suo
 
 backend/src/KareemPortfolio.HttpApi/App_Data/*.runtime.json
+.claude/settings.json

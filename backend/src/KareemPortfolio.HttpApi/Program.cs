@@ -7,6 +7,7 @@ using KareemPortfolio.HttpApi.Localization;
 using KareemPortfolio.HttpApi.Middleware;
 using KareemPortfolio.Infrastructure;
 using Microsoft.AspNetCore.Authentication;
+using Microsoft.OpenApi;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -29,9 +30,36 @@ builder.Services.AddAuthorization(options =>
     options.AddPolicy(
         PortfolioPermissions.Identity.Manage,
         policy => policy.RequireClaim("permission", PortfolioPermissions.Identity.Manage));
+    options.AddPolicy(
+        PortfolioPermissions.AppShell.Manage,
+        policy => policy.RequireClaim("permission", PortfolioPermissions.AppShell.Manage));
 });
 
 builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.SwaggerDoc("v1", new OpenApiInfo
+    {
+        Title = "Kareem Zarif Portfolio API",
+        Version = "v1",
+        Description = "Backend API for the full-stack portfolio MVP."
+    });
+
+    options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        Name = "Authorization",
+        Type = SecuritySchemeType.Http,
+        Scheme = "bearer",
+        BearerFormat = "JWT",
+        In = ParameterLocation.Header,
+        Description = "Enter the bearer token returned from /api/auth/login."
+    });
+    options.AddSecurityRequirement(document => new OpenApiSecurityRequirement
+    {
+        [new OpenApiSecuritySchemeReference("Bearer", document)] = []
+    });
+});
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
@@ -44,6 +72,15 @@ builder.Services.AddCors(options =>
 });
 
 var app = builder.Build();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI(options =>
+    {
+        options.SwaggerEndpoint("/swagger/v1/swagger.json", "Kareem Zarif Portfolio API v1");
+    });
+}
 
 app.UseMiddleware<ErrorHandlingMiddleware>();
 app.UseHttpsRedirection();

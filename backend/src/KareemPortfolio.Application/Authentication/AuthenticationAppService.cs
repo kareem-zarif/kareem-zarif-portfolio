@@ -42,7 +42,9 @@ public sealed class AuthenticationAppService : IAuthenticationAppService
         var permissions = new[]
         {
             PortfolioPermissions.Identity.Read,
-            PortfolioPermissions.Identity.Manage
+            PortfolioPermissions.Identity.Manage,
+            PortfolioPermissions.AppShell.Read,
+            PortfolioPermissions.AppShell.Manage
         };
         var expiresAtUtc = DateTimeOffset.UtcNow.AddMinutes(Math.Max(5, _options.AccessTokenMinutes));
         var token = _tokenService.CreateToken("portfolio-admin", input.UserName, permissions, expiresAtUtc);

@@ -1,5 +1,6 @@
 using KareemPortfolio.Application.Abstractions;
 using KareemPortfolio.Application.Contracts.Abstractions;
+using KareemPortfolio.Infrastructure.AppShell;
 using KareemPortfolio.Infrastructure.Authentication;
 using KareemPortfolio.Infrastructure.PortfolioIdentity;
 using Microsoft.Extensions.DependencyInjection;
@@ -11,6 +12,7 @@ public static class DependencyInjection
     public static IServiceCollection AddPortfolioInfrastructure(this IServiceCollection services)
     {
         services.AddSingleton<IPortfolioIdentityRepository, JsonPortfolioIdentityRepository>();
+        services.AddSingleton<IAppShellRepository, JsonAppShellRepository>();
         services.AddSingleton<IPortfolioTokenService, HmacJwtTokenService>();
 
         return services;

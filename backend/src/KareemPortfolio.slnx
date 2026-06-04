@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="KareemPortfolio.Application.Contracts/KareemPortfolio.Application.Contracts.csproj" />
+  <Project Path="KareemPortfolio.Application/KareemPortfolio.Application.csproj" />
+  <Project Path="KareemPortfolio.Domain/KareemPortfolio.Domain.csproj" />
+  <Project Path="KareemPortfolio.HttpApi/KareemPortfolio.HttpApi.csproj" />
+  <Project Path="KareemPortfolio.Infrastructure/KareemPortfolio.Infrastructure.csproj" />
+</Solution>

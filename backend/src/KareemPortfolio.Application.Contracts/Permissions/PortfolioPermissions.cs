@@ -9,4 +9,10 @@ public static class PortfolioPermissions
         public const string Read = GroupName + ".Identity.Read";
         public const string Manage = GroupName + ".Identity.Manage";
     }
+
+    public static class AppShell
+    {
+        public const string Read = GroupName + ".AppShell.Read";
+        public const string Manage = GroupName + ".AppShell.Manage";
+    }
 }

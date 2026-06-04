@@ -1,0 +1,402 @@
+{
+  "brandName": {
+    "en": "Kareem Zarif",
+    "ar": "\u0643\u0631\u064A\u0645 \u0638\u0631\u064A\u0641"
+  },
+  "brandInitials": "KZ",
+  "tagline": {
+    "en": "Business systems, not just screens.",
+    "ar": "\u0623\u0646\u0638\u0645\u0629 \u0623\u0639\u0645\u0627\u0644\u060C \u0648\u0644\u064A\u0633 \u0645\u062C\u0631\u062F \u0634\u0627\u0634\u0627\u062A."
+  },
+  "defaultCulture": "en",
+  "supportedCultures": [
+    "en",
+    "ar"
+  ],
+  "defaultTheme": "dark",
+  "supportedThemes": [
+    "dark",
+    "light"
+  ],
+  "navigation": [
+    {
+      "key": "home",
+      "label": {
+        "en": "Home",
+        "ar": "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629"
+      },
+      "route": "/",
+      "icon": "home",
+      "displayOrder": 10,
+      "layout": "public",
+      "requiresAuth": false,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": true
+    },
+    {
+      "key": "admin-dashboard",
+      "label": {
+        "en": "Dashboard",
+        "ar": "\u0644\u0648\u062D\u0629 \u0627\u0644\u062A\u062D\u0643\u0645"
+      },
+      "route": "/admin/dashboard",
+      "icon": "dashboard",
+      "displayOrder": 10,
+      "layout": "admin",
+      "requiresAuth": true,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": false
+    },
+    {
+      "key": "projects",
+      "label": {
+        "en": "Projects",
+        "ar": "\u0627\u0644\u0645\u0634\u0627\u0631\u064A\u0639"
+      },
+      "route": "/projects",
+      "icon": "layers",
+      "displayOrder": 20,
+      "layout": "public",
+      "requiresAuth": false,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": false
+    },
+    {
+      "key": "admin-projects",
+      "label": {
+        "en": "Projects",
+        "ar": "\u0627\u0644\u0645\u0634\u0627\u0631\u064A\u0639"
+      },
+      "route": "/admin/projects",
+      "icon": "layers",
+      "displayOrder": 20,
+      "layout": "admin",
+      "requiresAuth": true,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": false
+    },
+    {
+      "key": "experience",
+      "label": {
+        "en": "Experience",
+        "ar": "\u0627\u0644\u062E\u0628\u0631\u0627\u062A"
+      },
+      "route": "/experience",
+      "icon": "timeline",
+      "displayOrder": 30,
+      "layout": "public",
+      "requiresAuth": false,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": false
+    },
+    {
+      "key": "admin-skills",
+      "label": {
+        "en": "Skills",
+        "ar": "\u0627\u0644\u0645\u0647\u0627\u0631\u0627\u062A"
+      },
+      "route": "/admin/skills",
+      "icon": "stack",
+      "displayOrder": 30,
+      "layout": "admin",
+      "requiresAuth": true,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": false
+    },
+    {
+      "key": "contact",
+      "label": {
+        "en": "Contact",
+        "ar": "\u062A\u0648\u0627\u0635\u0644"
+      },
+      "route": "/contact",
+      "icon": "mail",
+      "displayOrder": 40,
+      "layout": "public",
+      "requiresAuth": false,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": false
+    },
+    {
+      "key": "admin-experience",
+      "label": {
+        "en": "Experience",
+        "ar": "\u0627\u0644\u062E\u0628\u0631\u0627\u062A"
+      },
+      "route": "/admin/experience",
+      "icon": "timeline",
+      "displayOrder": 40,
+      "layout": "admin",
+      "requiresAuth": true,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": false
+    },
+    {
+      "key": "admin-messages",
+      "label": {
+        "en": "Messages",
+        "ar": "\u0627\u0644\u0631\u0633\u0627\u0626\u0644"
+      },
+      "route": "/admin/messages",
+      "icon": "inbox",
+      "displayOrder": 50,
+      "layout": "admin",
+      "requiresAuth": true,
+      "isExternal": false,
+      "openInNewTab": false,
+      "exactMatch": false
+    }
+  ],
+  "footerLinks": [
+    {
+      "key": "footer-home",
+      "label": {
+        "en": "Home",
+        "ar": "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629"
+      },
+      "url": "/",
+      "icon": "home",
+      "group": "navigate",
+      "displayOrder": 10,
+      "isExternal": false,
+      "openInNewTab": false
+    },
+    {
+      "key": "footer-projects",
+      "label": {
+        "en": "Projects",
+        "ar": "\u0627\u0644\u0645\u0634\u0627\u0631\u064A\u0639"
+      },
+      "url": "/projects",
+      "icon": "layers",
+      "group": "navigate",
+      "displayOrder": 20,
+      "isExternal": false,
+      "openInNewTab": false
+    },
+    {
+      "key": "footer-experience",
+      "label": {
+        "en": "Experience",
+        "ar": "\u0627\u0644\u062E\u0628\u0631\u0627\u062A"
+      },
+      "url": "/experience",
+      "icon": "timeline",
+      "group": "navigate",
+      "displayOrder": 30,
+      "isExternal": false,
+      "openInNewTab": false
+    },
+    {
+      "key": "footer-contact",
+      "label": {
+        "en": "Contact",
+        "ar": "\u062A\u0648\u0627\u0635\u0644"
+      },
+      "url": "/contact",
+      "icon": "mail",
+      "group": "navigate",
+      "displayOrder": 40,
+      "isExternal": false,
+      "openInNewTab": false
+    },
+    {
+      "key": "github",
+      "label": {
+        "en": "GitHub",
+        "ar": "GitHub"
+      },
+      "url": "https://github.com/kareem-zarif",
+      "icon": "github",
+      "group": "social",
+      "displayOrder": 50,
+      "isExternal": true,
+      "openInNewTab": true
+    },
+    {
+      "key": "linkedin",
+      "label": {
+        "en": "LinkedIn",
+        "ar": "LinkedIn"
+      },
+      "url": "https://www.linkedin.com/in/kareem-zarif",
+      "icon": "linkedin",
+      "group": "social",
+      "displayOrder": 60,
+      "isExternal": true,
+      "openInNewTab": true
+    },
+    {
+      "key": "email",
+      "label": {
+        "en": "Email",
+        "ar": "\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A"
+      },
+      "url": "mailto:hello@kareemzarif.dev",
+      "icon": "mail",
+      "group": "contact",
+      "displayOrder": 70,
+      "isExternal": true,
+      "openInNewTab": false
+    },
+    {
+      "key": "download-cv",
+      "label": {
+        "en": "Download CV",
+        "ar": "\u062A\u062D\u0645\u064A\u0644 \u0627\u0644\u0633\u064A\u0631\u0629 \u0627\u0644\u0630\u0627\u062A\u064A\u0629"
+      },
+      "url": "/assets/kareem-zarif-cv.pdf",
+      "icon": "download",
+      "group": "resources",
+      "displayOrder": 80,
+      "isExternal": false,
+      "openInNewTab": true
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "layout": "public",
+      "title": {
+        "en": "Home",
+        "ar": "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629"
+      },
+      "requiresAuth": false,
+      "isDynamic": false,
+      "displayOrder": 10
+    },
+    {
+      "path": "/projects",
+      "layout": "public",
+      "title": {
+        "en": "Projects",
+        "ar": "\u0627\u0644\u0645\u0634\u0627\u0631\u064A\u0639"
+      },
+      "requiresAuth": false,
+      "isDynamic": false,
+      "displayOrder": 20
+    },
+    {
+      "path": "/projects/:slug",
+      "layout": "public",
+      "title": {
+        "en": "Project Case Study",
+        "ar": "\u062F\u0631\u0627\u0633\u0629 \u062D\u0627\u0644\u0629 \u0627\u0644\u0645\u0634\u0631\u0648\u0639"
+      },
+      "requiresAuth": false,
+      "isDynamic": true,
+      "displayOrder": 30
+    },
+    {
+      "path": "/experience",
+      "layout": "public",
+      "title": {
+        "en": "Experience",
+        "ar": "\u0627\u0644\u062E\u0628\u0631\u0627\u062A"
+      },
+      "requiresAuth": false,
+      "isDynamic": false,
+      "displayOrder": 40
+    },
+    {
+      "path": "/contact",
+      "layout": "public",
+      "title": {
+        "en": "Contact",
+        "ar": "\u062A\u0648\u0627\u0635\u0644"
+      },
+      "requiresAuth": false,
+      "isDynamic": false,
+      "displayOrder": 50
+    },
+    {
+      "path": "/admin/login",
+      "layout": "admin",
+      "title": {
+        "en": "Admin Login",
+        "ar": "\u062F\u062E\u0648\u0644 \u0627\u0644\u0645\u062F\u064A\u0631"
+      },
+      "requiresAuth": false,
+      "isDynamic": false,
+      "displayOrder": 60
+    },
+    {
+      "path": "/admin/dashboard",
+      "layout": "admin",
+      "title": {
+        "en": "Dashboard",
+        "ar": "\u0644\u0648\u062D\u0629 \u0627\u0644\u062A\u062D\u0643\u0645"
+      },
+      "requiresAuth": true,
+      "isDynamic": false,
+      "displayOrder": 70
+    },
+    {
+      "path": "/admin/projects",
+      "layout": "admin",
+      "title": {
+        "en": "Manage Projects",
+        "ar": "\u0625\u062F\u0627\u0631\u0629 \u0627\u0644\u0645\u0634\u0627\u0631\u064A\u0639"
+      },
+      "requiresAuth": true,
+      "isDynamic": false,
+      "displayOrder": 80
+    },
+    {
+      "path": "/admin/skills",
+      "layout": "admin",
+      "title": {
+        "en": "Manage Skills",
+        "ar": "\u0625\u062F\u0627\u0631\u0629 \u0627\u0644\u0645\u0647\u0627\u0631\u0627\u062A"
+      },
+      "requiresAuth": true,
+      "isDynamic": false,
+      "displayOrder": 90
+    },
+    {
+      "path": "/admin/experience",
+      "layout": "admin",
+      "title": {
+        "en": "Manage Experience",
+        "ar": "\u0625\u062F\u0627\u0631\u0629 \u0627\u0644\u062E\u0628\u0631\u0627\u062A"
+      },
+      "requiresAuth": true,
+      "isDynamic": false,
+      "displayOrder": 100
+    },
+    {
+      "path": "/admin/messages",
+      "layout": "admin",
+      "title": {
+        "en": "Messages",
+        "ar": "\u0627\u0644\u0631\u0633\u0627\u0626\u0644"
+      },
+      "requiresAuth": true,
+      "isDynamic": false,
+      "displayOrder": 110
+    }
+  ],
+  "notFound": {
+    "title": {
+      "en": "Page not found",
+      "ar": "\u0627\u0644\u0635\u0641\u062D\u0629 \u063A\u064A\u0631 \u0645\u0648\u062C\u0648\u062F\u0629"
+    },
+    "description": {
+      "en": "The page you are looking for doesn\u0027t exist or has moved.",
+      "ar": "\u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u062A\u064A \u062A\u0628\u062D\u062B \u0639\u0646\u0647\u0627 \u063A\u064A\u0631 \u0645\u0648\u062C\u0648\u062F\u0629 \u0623\u0648 \u062A\u0645 \u0646\u0642\u0644\u0647\u0627."
+    },
+    "homeCtaLabel": {
+      "en": "Back to home",
+      "ar": "\u0627\u0644\u0639\u0648\u062F\u0629 \u0625\u0644\u0649 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629"
+    },
+    "homeRoute": "/"
+  }
+}
