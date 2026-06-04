@@ -47,3 +47,83 @@ The goal is to showcase not just UI development, but **real business system thin
 ---
 
 ## 🏗️ Architecture
+
+
+---
+
+## 🧠 Project Philosophy
+
+This project is designed with a **business-first mindset**, focusing on:
+
+- Real-world workflows
+- Clean Architecture principles
+- Scalability & maintainability
+- Separation of concerns
+- Professional deployment structure
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend
+- ASP.NET Core Web API
+- C#
+- Entity Framework Core
+- JWT Authentication
+- SQL Server
+
+### Frontend
+- Angular
+- TypeScript
+- HTML / SCSS
+- Responsive Design
+
+### Dev Tools
+- Visual Studio / VS Code
+- SQL Server Management Studio
+- Git & GitHub
+- Postman
+
+---
+
+## 📂 Project Modules
+
+- Portfolio Module (Public UI)
+- Admin Module (Dashboard)
+- Contact Module
+- Projects Management
+- Skills Management
+- Experience Management
+
+---
+
+## 🚀 Deployment
+
+- Frontend: GitHub Pages / Netlify
+- Backend: Azure App Service (F1 Free Tier)
+- Database: Azure SQL Free Tier
+
+---
+
+## 📸 Screenshots
+
+
+---
+
+## 📌 Status
+
+🚧 In Active Development
+
+---
+
+## 👤 Author
+
+**Kareem Zarif**
+- GitHub: [kareem-zarif](https://github.com/kareem-zarif)
+- LinkedIn: https://www.linkedin.com/in/kareem-zarif-a566241a8/
+
+---
+
+## ⭐ Goal
+
+This project is part of my journey to become a strong **.NET Full Stack Engineer specialized in business systems**
